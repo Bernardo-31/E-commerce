@@ -1,0 +1,13 @@
+
+        /* Estilo para o hover nos botões */
+        .btn {
+            transition: background-color 0.3s, box-shadow 0.3s;
+        }
+        .btn:hover {
+            background-color: #D4AF37; /* Dourado */
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+        .product-card:hover {
+            transform: scale(1.05);
+            transition: transform 0.3s;
+        }

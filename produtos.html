@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skinfinity - Produtos de Beleza</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Cabeçalho -->
+    <header class="fixed top-0 left-0 right-0 bg-white shadow-md z-10">
+        <div class="container mx-auto flex justify-between items-center p-4">
+            <div class="text-2xl font-bold text-pink-500"> <a href="index.html">Skinfinity</a></div>
+            <div class="flex-grow mx-4">
+                <input type="text" placeholder="Buscar produtos..." class="w-full p-2 border border-gray-300 rounded">
+            </div>
+            <div class="flex space-x-4">
+                <a href="contato.html" class="text-gray-600 hover:text-pink-500">👤</a>
+                <a href="produtos.html" class="text-gray-600 hover:text-pink-500">🛒</a>
+                <a href="quem.html" class="text-gray-600 hover:text-pink-500">❤️</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Principal -->
+    <div class="mt-16 bg-pink-100 text-center py-10">
+        <h1 class="text-4xl font-bold text-pink-600">Produtos</h1>
+        <p class="mt-4 text-lg text-gray-700">Na Skinfinity, acreditamos que cada mulher merece se sentir linda e confiante.</p>
+        <a href="produtos.html" class="btn mt-4 bg-pink-500 text-white px-6 py-2 rounded">Comprar agora</a>
+    </div>
+
+  <!-- Produtos em Destaque -->
+    <div class="container mx-auto mt-8 p-4">
+        <h2 class="text-2xl font-bold text-center mb-4">Produtos em Destaque</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+            <!-- Card de Produto -->
+            <div class="product-card bg-white border rounded-lg shadow-md p-4 hover:shadow-lg">
+                <img src="nieva.webp" alt="Produto 1" class="w-full h-40 object-cover rounded">
+                <h3 class="mt-2 font-semibold">Hidratante facial</h3>
+                <p class="text-lg text-pink-500">R$ 99,90</p>
+                <button class="btn mt-2 bg-pink-500 text-white px-4 py-2 rounded">Adicionar ao carrinho</button>
+            </div>
+            <!-- Repetir o card para mais produtos -->
+            <div class="product-card bg-white border rounded-lg shadow-md p-4 hover:shadow-lg">
+                <img src="br-11134207-7r98o-m3xwlzlz2zff4e.jpg" alt="Produto 2" class="w-full h-40 object-cover rounded">
+                <h3 class="mt-2 font-semibold">Body splash</h3>
+                <p class="text-lg text-pink-500">R$ 89,90</p>
+                <button class="btn mt-2 bg-pink-500 text-white px-4 py-2 rounded">Adicionar ao carrinho</button>
+            </div>
+            <div class="product-card bg-white border rounded-lg shadow-md p-4 hover:shadow-lg">
+                <img src="NATBRA-118445_1.jpg" alt="Produto 3" class="w-full h-40 object-cover rounded">
+                <h3 class="mt-2 font-semibold">Batom Lip Tint </h3>
+                <p class="text-lg text-pink-500">R$ 79,90</p>
+                <button class="btn mt-2 bg-pink-500 text-white px-4 py-2 rounded">Adicionar ao carrinho</button>
+            </div>
+            <div class="product-card bg-white border rounded-lg shadow-md p-4 hover:shadow-lg">
+                <img src="D_NQ_NP_2X_808295-MLU72206185940_102023-F.webp" alt="Produto 4" class="w-full h-40 object-cover rounded">
+                <h3 class="mt-2 font-semibold">Necessair</h3>
+                <p class="text-lg text-pink-500">R$ 69,90</p>
+                <button class="btn mt-2 bg-pink-500 text-white px-4 py-2 rounded">Adicionar ao carrinho</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-100 mt-10 py-6">
+        <div class="container mx-auto text-center">
+            <div class="mb-4">
+                <a href="#" class="text-gray-600 hover:text-pink-500">Ajuda</a> | 
+                <a href="#" class="text-gray-600 hover:text-pink-500">Sobre a loja</a> | 
+                <a href="#" class="text-gray-600 hover:text-pink-500">Redes sociais</a>
+            </div>
+            <p class="text-gray-500 text-sm">© 2025 Skinfinity. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
